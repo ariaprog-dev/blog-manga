@@ -23,14 +23,14 @@ sidebarProducts:
   url: https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F113780%2Fb900lkds02599%2F&af_id=DMMaria-999&ch=api
   imageUrl: https://ebook-assets.dmm.com/digital/e-book/b900lkds02599/b900lkds02599pl.jpg
   microCopy: 詳細を見る
-- title: つらつらわらじ 備前熊田家参勤絵巻 5
-  url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt07295393%2F&af_id=DMMaria-999&ch=api
-  imageUrl: https://pics.dmm.com/mono/book/comic/bkt07295393/bkt07295393pl.jpg
+- title: つらつらわらじ（5）【電子書籍】
+  url: https://hb.afl.rakuten.co.jp/hgc/g00reb41.ve2q58c2.g00reb41.ve2q61ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenkobo-ebooks%2F6755c576ebf93c3b80ff83613f5f0a29%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenkobo-ebooks%2Fi%2F16362093%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7102/2000000227102.jpg?_ex=600x600
   microCopy: 詳細を見る
 heroImages:
 - https://ebook-assets.dmm.com/digital/e-book/b900ukds03376/b900ukds03376pl.jpg
 - https://ebook-assets.dmm.com/digital/e-book/b900lkds02599/b900lkds02599pl.jpg
-- https://pics.dmm.com/mono/book/comic/bkt07295393/bkt07295393pl.jpg
+- https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/7102/2000000227102.jpg?_ex=600x600
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
 

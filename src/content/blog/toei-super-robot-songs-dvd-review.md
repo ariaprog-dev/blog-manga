@@ -22,9 +22,9 @@ sidebarProducts:
   url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fdvd%2F-%2Fdetail%2F%3D%2Fcid%3Dn_659cobc6517%2F&af_id=DMMaria-999&ch=api
   imageUrl: https://pics.dmm.com/mono/movie/animation/n_659cobc6517/n_659cobc6517pl.jpg
   microCopy: 詳細を見る
-- title: TVサイズ！東映アニメーション主題歌集（2）
-  url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fcd%2F-%2Fdetail%2F%3D%2Fcid%3Dcd_123cocx33832s%2F&af_id=DMMaria-999&ch=api
-  imageUrl: https://pics.dmm.com/mono/cd/anime_game/cd_123cocx33832s/cd_123cocx33832spl.jpg
+- title: 東映アニメーション 創立50周年記念 TVサイズ！主題歌集 Vol.2
+  url: https://hb.afl.rakuten.co.jp/hgc/g00qk9a1.ve2q583d.g00qk9a1.ve2q6571/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurugaya-a-too%2F543601-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsurugaya-a-too%2Fi%2F366177392%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/surugaya-a-too/cabinet/0064/120025469m.jpg?_ex=600x600
   microCopy: 詳細を見る
 - title: TVサイズ！東映アニメーション主題歌集（1）
   url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fcd%2F-%2Fdetail%2F%3D%2Fcid%3Dcd_123cocx33831s%2F&af_id=DMMaria-999&ch=api
@@ -32,7 +32,7 @@ sidebarProducts:
   microCopy: 詳細を見る
 heroImages:
 - https://pics.dmm.com/mono/movie/animation/n_659cobc6517/n_659cobc6517pl.jpg
-- https://pics.dmm.com/mono/cd/anime_game/cd_123cocx33832s/cd_123cocx33832spl.jpg
+- https://thumbnail.image.rakuten.co.jp/@0_mall/surugaya-a-too/cabinet/0064/120025469m.jpg?_ex=600x600
 - https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4565/4988001754565.jpg?_ex=600x600
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -118,7 +118,7 @@ DVDは映像を伴うため、単に音楽を聴くだけでなく、映像機�
 | 確認項目・ラインナップ | 仕様・価格目安 | 選定時の確認ポイント |
 | :--- | :--- | :--- |
 | 燃えろ！東映スーパーロボット主題歌大全集 | 最新価格は各ショップで確認 | 代表・注目掲載商品 |
-| TVサイズ！東映アニメーション主題歌集（2） | 最新価格は各ショップで確認 | 関連・別巻／周辺ラインナップ 2 |
+| 東映アニメーション 創立50周年記念 TVサイズ！主題歌集 Vol.2 | 最新価格は各ショップで確認 | 関連・別巻／周辺ラインナップ 2 |
 | TVサイズ！東映アニメーション主題歌集（1） | 最新価格は各ショップで確認 | 関連・別巻／周辺ラインナップ 3 |
 
 <p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/kingdom-anime-dvdbox-kokuyoukyou/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">TVアニメ「キングダム」黒羊丘の戦い DVDBOX！乱世を駆け抜ける戦士たちの叙事詩</a> ／ <a href="/blog/kingdom-anime-dvdbox-seikyou-jouyou-aigoku/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">TVアニメ「キングダム」DVDBOXは買うべき？成蟜たちの運命に涙した理由</a></p>

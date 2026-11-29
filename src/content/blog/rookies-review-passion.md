@@ -2,7 +2,7 @@
 title: 『ROOKIES』DMMTVで熱血青春！夢を追う男たちの魂の物語
 description: 不器用な男たちが夢を追いかける姿を描いた『ROOKIES』。泥臭い情熱と仲間との絆、そして再生の物語をDMMTVで視聴する魅力を、熱烈なファンが独自の視点で深掘りする。
 pubDate: '2026-09-05'
-heroImage: https://pics.dmm.com/mono/movie/japanese_tv/n_1058tced0325/n_1058tced0325pl.jpg
+heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/doriem/cabinet/a133/066468.jpg?_ex=600x600
 genre: manga
 mediaType: comic
 faq:
@@ -14,8 +14,8 @@ faq:
     answer: '基本的にはTVドラマシリーズから視聴するのが効果的だ。物語の基礎となるキャラクターたちの出会いや成長の過程が詳しく描かれているため、ドラマシリーズを先に見てから映画版『ROOKIES -卒業-』を視聴すると、より深く作品の世界観に入り込めます。'
 sidebarProducts:
 - title: ROOKIES（ルーキーズ） 裏（うら）BOX
-  url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fdvd%2F-%2Fdetail%2F%3D%2Fcid%3Dn_1058tced0325%2F&af_id=DMMaria-999&ch=api
-  imageUrl: https://pics.dmm.com/mono/movie/japanese_tv/n_1058tced0325/n_1058tced0325pl.jpg
+  url: https://hb.afl.rakuten.co.jp/hgc/g00spo31.ve2q5fbb.g00spo31.ve2q6c23/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdoriem%2Fyb001csmgmo%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdoriem%2Fi%2F10271878%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/doriem/cabinet/a133/066468.jpg?_ex=600x600
   microCopy: 詳細を見る
 - title: ROOKIES-卒業- LAST DVD ALBUM
   url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fdvd%2F-%2Fdetail%2F%3D%2Fcid%3Dn_1058tced0634%2F&af_id=DMMaria-999&ch=api
@@ -26,7 +26,7 @@ sidebarProducts:
   imageUrl: https://ebook-assets.dmm.com/digital/e-book/b950xshes18688/b950xshes18688pl.jpg
   microCopy: 詳細を見る
 heroImages:
-- https://pics.dmm.com/mono/movie/japanese_tv/n_1058tced0325/n_1058tced0325pl.jpg
+- https://thumbnail.image.rakuten.co.jp/@0_mall/doriem/cabinet/a133/066468.jpg?_ex=600x600
 - https://pics.dmm.com/mono/movie/japanese/n_1058tced0634/n_1058tced0634pl.jpg
 - https://ebook-assets.dmm.com/digital/e-book/b950xshes18688/b950xshes18688pl.jpg
 ---
@@ -39,7 +39,7 @@ DMMTVで手軽に視聴できるROOKIESは、忘れかけていた情熱を思�
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://pics.dmm.com/mono/movie/japanese_tv/n_1058tced0325/n_1058tced0325pl.jpg" alt="ROOKIES（ルーキーズ） 裏（うら）BOX" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/doriem/cabinet/a133/066468.jpg?_ex=600x600" alt="ROOKIES（ルーキーズ） 裏（うら）BOX" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #eff6ff; color: #1d4ed8; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">📘 編集部イチオシ名作</span><span style="color: #64748b; font-size: 0.75rem;">実写ドラマBOX / 原作コミック</span></div>

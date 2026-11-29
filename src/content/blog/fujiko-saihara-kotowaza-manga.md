@@ -20,8 +20,8 @@ sidebarProducts:
   imageUrl: https://ebook-assets.dmm.com/digital/e-book/b600csgk06944/b600csgk06944pl.jpg
   microCopy: DMMで今すぐ読む
 - title: 藤子不二雄A＆西原理恵子の人生ことわざ面白漫辞典 2
-  url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt34384510%2F&af_id=DMMaria-999&ch=api
-  imageUrl: https://pics.dmm.com/mono/book/comic/bkt34384510/bkt34384510pl.jpg
+  url: https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17238298%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20731401%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3782/9784091793782_1_2.jpg?_ex=600x600
   microCopy: 詳細を見る
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。

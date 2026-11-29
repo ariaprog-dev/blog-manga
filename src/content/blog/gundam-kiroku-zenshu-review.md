@@ -2,7 +2,7 @@
 title: '初代ガンダム創造の原点！日本サンライズ版『機動戦士ガンダム 記録全集』と関連設定資料の現在'
 description: '初代『機動戦士ガンダム』の制作記録として日本サンライズから刊行された伝説の『記録全集』全5巻の資料的価値と、現行で入手しやすい公式設定資料集・研究書籍の選び方を徹底解説します。'
 pubDate: '2026-09-11'
-heroImage: 'https://pics.dmm.com/mono/book/entertainment/bkt34818062/bkt34818062pl.jpg'
+heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6730/9784815626730_1_9.jpg?_ex=600x600'
 genre: 'manga'
 mediaType: 'comic'
 tags:
@@ -15,13 +15,13 @@ faq:
   - question: '『機動戦士ガンダム 記録全集』と近年の関連設定資料集はどのように選べばよいですか？'
     answer: '1979年放送当時の熱量や原典資料の記録性に触れるなら『記録全集』の復刻・資料情報を確認しつつ、モビルスーツのメカニック変遷や科学考証まで体系的に手元へ置きたい場合は、サンライズ監修の現行設定資料集や宇宙世紀解説本から揃えるのが現実的です。'
 sidebarProducts:
-  - title: '機動戦士ガンダムF90設定資料集 1990-2025（サンライズ）'
-    url: 'https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt34818062%2F&af_id=DMMaria-999&ch=api'
-    imageUrl: 'https://pics.dmm.com/mono/book/entertainment/bkt34818062/bkt34818062pl.jpg'
+  - title: '機動戦士ガンダム F90 設定資料集（GA Graphic）'
+    url: 'https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F18321320%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F21686242%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6730/9784815626730_1_9.jpg?_ex=600x600'
     microCopy: '関連設定資料を見る'
-  - title: '機動戦士ガンダム宇宙世紀vs.現代科学'
-    url: 'https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt34320074%2F&af_id=DMMaria-999&ch=api'
-    imageUrl: 'https://pics.dmm.com/mono/book/entertainment/bkt34320074/bkt34320074pl.jpg'
+  - title: '機動戦士ガンダム 宇宙世紀vs.現代科学'
+    url: 'https://hb.afl.rakuten.co.jp/hgc/g00q0721.ve2q5176.g00q0721.ve2q6e77/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F17038747%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F20580913%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5043/9784839975043.jpg?_ex=600x600'
     microCopy: '関連書籍を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -35,7 +35,7 @@ sidebarProducts:
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://pics.dmm.com/mono/book/entertainment/bkt34818062/bkt34818062pl.jpg" alt="機動戦士ガンダムF90設定資料集 1990-2025（関連公式資料）" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6730/9784815626730_1_9.jpg?_ex=600x600" alt="機動戦士ガンダム F90 設定資料集（関連公式資料）" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #fffbeb; color: #78350f; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">📚 現行入手可能な関連資料</span><span style="color: #64748b; font-size: 0.75rem;">サンライズ関連設定資料・宇宙世紀研究</span></div>

@@ -2,13 +2,13 @@
 title: '横山光輝『伊達政宗』全4巻レビュー！独眼竜の人間ドラマと横山劇画の読みどころ'
 description: '横山光輝版『伊達政宗』全4巻の魅力を徹底レビュー。山岡荘八原作による戦国ロマンの真髄、人間味あふれる独眼竜の成長と苦悩、全巻揃えて通読すべき理由を解説。'
 pubDate: '2026-10-17'
-heroImage: 'https://pics.dmm.com/mono/book/etc/bkt28344465/bkt28344465pl.jpg'
+heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/renet3/cabinet/scan280/0000078394.jpg?_ex=600x600'
 genre: 'manga'
 mediaType: 'comic'
 heroImages:
-  - 'https://pics.dmm.com/mono/book/etc/bkt28344465/bkt28344465pl.jpg'
-  - 'https://pics.dmm.com/mono/book/etc/bkt28344466/bkt28344466pl.jpg'
-  - 'https://pics.dmm.com/mono/book/etc/bkt28362405/bkt28362405pl.jpg'
+  - 'https://thumbnail.image.rakuten.co.jp/@0_mall/renet3/cabinet/scan280/0000078394.jpg?_ex=600x600'
+  - 'https://thumbnail.image.rakuten.co.jp/@0_mall/bookoffonline/cabinet/1900/0011377901l.jpg?_ex=600x600'
+  - 'https://thumbnail.image.rakuten.co.jp/@0_mall/comicset/cabinet/syouhin/08663072/c05-4263.jpg?_ex=600x600'
 tags:
   - 'angle:review'
 faq:
@@ -20,16 +20,16 @@ faq:
     answer: '紙媒体は書棚に並べてコレクションする満足感や、ページをめくる手触りがあります。一方、電子書籍は場所を取らず、どこでも手軽に読めるのが利点です。ご自身の読書習慣や保管スペースを考慮して選ぶと良いでしょう。'
 sidebarProducts:
   - title: '伊達政宗 1（横山光輝）'
-    url: 'https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt28344465%2F&af_id=DMMaria-999&ch=api'
-    imageUrl: 'https://pics.dmm.com/mono/book/etc/bkt28344465/bkt28344465pl.jpg'
+    url: 'https://hb.afl.rakuten.co.jp/hgc/g00s4sx1.ve2q56bc.g00s4sx1.ve2q6ccc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenet3%2F0000078394%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenet3%2Fi%2F10154392%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/renet3/cabinet/scan280/0000078394.jpg?_ex=600x600'
     microCopy: '詳細を見る'
   - title: '伊達政宗 2（横山光輝）'
-    url: 'https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt28344466%2F&af_id=DMMaria-999&ch=api'
-    imageUrl: 'https://pics.dmm.com/mono/book/etc/bkt28344466/bkt28344466pl.jpg'
+    url: 'https://hb.afl.rakuten.co.jp/hgc/g00rc681.ve2q5dc9.g00rc681.ve2q61dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbookoffonline%2F0011377901%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbookoffonline%2Fi%2F10351235%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/bookoffonline/cabinet/1900/0011377901l.jpg?_ex=600x600'
     microCopy: '詳細を見る'
-  - title: '伊達政宗 4（横山光輝）'
-    url: 'https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt28362405%2F&af_id=DMMaria-999&ch=api'
-    imageUrl: 'https://pics.dmm.com/mono/book/etc/bkt28362405/bkt28362405pl.jpg'
+  - title: '伊達政宗 文庫版 1〜4巻完結セット（横山光輝）'
+    url: 'https://hb.afl.rakuten.co.jp/hgc/g00qs411.ve2q582c.g00qs411.ve2q6adc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomicset%2F11330477%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomicset%2Fi%2F11330477%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b'
+    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/comicset/cabinet/syouhin/08663072/c05-4263.jpg?_ex=600x600'
     microCopy: '詳細を見る'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
@@ -41,7 +41,7 @@ sidebarProducts:
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
 <div style="flex: 0 0 220px; max-width: 240px; min-width: 180px; margin: 0 auto; text-align: center;">
-<img src="https://pics.dmm.com/mono/book/etc/bkt28344465/bkt28344465pl.jpg" alt="伊達政宗 1巻" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
+<img src="https://thumbnail.image.rakuten.co.jp/@0_mall/renet3/cabinet/scan280/0000078394.jpg?_ex=600x600" alt="伊達政宗 1巻" style="width: 100%; max-width: 220px; height: auto; max-height: 220px; object-fit: contain; border-radius: 10px; border: 1px solid #edf2f7; box-shadow: 0 4px 12px rgba(0,0,0,0.06);" loading="lazy" />
 </div>
 <div style="flex: 1 1 280px;">
 <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px;"><span style="background: #eff6ff; color: #1d4ed8; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: bold;">📘 編集部イチオシ名作</span><span style="color: #64748b; font-size: 0.75rem;">完結・全巻セット / リマスター</span></div>
