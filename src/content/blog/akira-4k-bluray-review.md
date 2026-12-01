@@ -80,7 +80,7 @@ sidebarProducts:
 
 **【表の見方のポイント】** 特に2行目の「HDR規格（HDR10による漆黒とネオンの階調）」と3行目の「ハイパーソニック・エフェクト（192kHz/24bit音源）」に着目してほしい。単なる解像度の向上（フルHD→4K）にとどまらず、ネオ東京の夜景のコントラストと身体を貫くガムラン音楽の音響情報量が別次元に到達している理由がわかる。
 
-| 比較項目 | 従来Blu-ray版（2009年） | AKIRA 4Kリマスター版（2020年） | 進化ポイントと体感差 |
+| 比較項目 | 従来Blu-ray版（2009年） | <a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DAKIRA%25204K" target="_blank" rel="noopener noreferrer sponsored">AKIRA 4Kリマスター版（2020年）</a> | 進化ポイントと体感差 |
 | :--- | :--- | :--- | :--- |
 | <strong>映像解像度</strong> | フルHD（1920 × 1080） | <strong>4K（3840 × 2160）</strong> | <strong>画素数4倍・背景看板の微細な文字まで判読可能</strong> |
 | <strong>ダイナミックレンジ</strong> | SDR（標準輝度） | <strong>HDR10対応</strong> | <strong>金田のバイクのテールランプや爆発光の輝度が圧倒的</strong> |

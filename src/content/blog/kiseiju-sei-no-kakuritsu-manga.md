@@ -84,8 +84,8 @@ mediaType: comic
 
 | 媒体・鑑賞形態 | 主な特徴 | 参考価格・料金目安 |
 | :--- | :--- | :--- |
-| 原作コミック『寄生獣』（電子書籍・単行本） | 岩明均による緻密な間合い・心理描写を自分のペースで読み込める原作 | 最新価格は各ショップで確認 |
-| アニメ『寄生獣 セイの格率』（DMMTV等の動画配信） | 現代的な演出・声優の演技・劇伴とアクションで全話をテンポよく視聴可能 | 月額・都度課金プラン（最新料金は公式サイトで確認） |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AF%2584%25E7%2594%259F%25E7%258D%25A3" target="_blank" rel="noopener noreferrer sponsored">原作コミック『寄生獣』（電子書籍・単行本）</a> | 岩明均による緻密な間合い・心理描写を自分のペースで読み込める原作 | <a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AF%2584%25E7%2594%259F%25E7%258D%25A3" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%AF%84%E7%94%9F%E7%8D%A3%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> |
+| <a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E5%25AF%2584%25E7%2594%259F%25E7%258D%25A3%2520%25E3%2582%25BB%25E3%2582%25A4%25E3%2581%25AE%25E6%25A0%25BC%25E7%258E%2587" target="_blank" rel="noopener noreferrer sponsored">アニメ『寄生獣 セイの格率』</a>（DMMTV等の動画配信） | 現代的な演出・声優の演技・劇伴とアクションで全話をテンポよく視聴可能 | 月額・都度課金プラン（最新料金は公式サイトで確認） |
 
 現代社会において、環境問題や異文化理解といったテーマが重要視される中で、この作品が提示する問いは、より重要性が増している。インターネットの普及により、多様な価値観に触れる機会が増加した。しかし同時に、排他的な思想や分断も深まっている。このような時代において、新一とミギーのように、異質な存在と向き合い、理解に努める姿勢の重要性を、この作品は示す。
 

@@ -79,7 +79,7 @@ sidebarProducts:
 
 **【表の見方のポイント】** 表の2行目「展開時の全高・全幅（巨大デバイス《Bloodprayers》）」に注目してほしい。本体は標準的な1/8スケール（約25cm／全高約250mm）だが、背後に広がる巨大ブレードデバイスの横幅と奥行きが一般的なフィギュアの2倍近くに達するため、単なるスケール表記以上の圧倒的な占有空間を把握できる。
 
-| 項目 | 一般的な1/8スケールフィギュア | BEATLESS 紅霞 1/8スケール | 特筆すべき優位点 |
+| 項目 | 一般的な1/8スケールフィギュア | <a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DBEATLESS%2520%25E7%25B4%2585%25E9%259C%259E%25201%25208%25E3%2582%25B9%25E3%2582%25B1%25E3%2583%25BC%25E3%2583%25AB" target="_blank" rel="noopener noreferrer sponsored">BEATLESS 紅霞 1/8スケール</a> | 特筆すべき優位点 |
 | :--- | :--- | :--- | :--- |
 | <strong>全高サイズ</strong> | 約200mm〜220mm前後 | <strong>約250mm（台座含む）</strong> | デバイス展開により高さ・横幅ともに1/7級の存在感 |
 | <strong>武装パーツ</strong> | なし、または小型武器 | <strong>超大型デバイス「Bloodprayers」</strong> | <strong>複数のブレードパーツと変形機構を精密再現</strong> |

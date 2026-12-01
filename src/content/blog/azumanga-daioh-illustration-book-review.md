@@ -112,9 +112,9 @@ KADOKAWA あずまんが大王は、連載当時のカラーイラストや単�
 ---
 【表の見方のポイント】
 特に「どのような楽しみ方ができるか」と「ファンとしてのコレクション価値」を見てほしい。
-| 項目 | KADOKAWA あずまんが大王 イラスト集 | ファンとしての楽しみ方 |
+| 項目 | <a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DKADOKAWA%2520%25E3%2581%2582%25E3%2581%259A%25E3%2581%25BE%25E3%2582%2593%25E3%2581%258C%25E5%25A4%25A7%25E7%258E%258B%2520%25E3%2582%25A4%25E3%2583%25A9%25E3%2582%25B9%25E3%2583%2588%25E9%259B%2586" target="_blank" rel="noopener noreferrer sponsored">KADOKAWA あずまんが大王 イラスト集</a> | ファンとしての楽しみ方 |
 | :--- | :--- | :--- |
-| <strong>価格</strong> | 最新価格は各ショップで確認 | 最新価格は各ショップで確認 |
+| <strong>価格</strong> | <a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3DKADOKAWA%2520%25E3%2581%2582%25E3%2581%259A%25E3%2581%25BE%25E3%2582%2593%25E3%2581%258C%25E5%25A4%25A7%25E7%258E%258B%2520%25E3%2582%25A4%25E3%2583%25A9%25E3%2582%25B9%25E3%2583%2588%25E9%259B%2586" target="_blank" rel="noopener noreferrer sponsored">Amazon</a> / <a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FKADOKAWA%20%E3%81%82%E3%81%9A%E3%81%BE%E3%82%93%E3%81%8C%E5%A4%A7%E7%8E%8B%20%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E9%9B%86%2F" target="_blank" rel="noopener noreferrer sponsored">楽天</a> | 最新価格は各ショップで確認 |
 | <strong>ページ数</strong> | <strong>128ページ</strong> | 物語性より、<strong>一枚絵の深さ</strong>を追求。1ページあたりの情報量は多い。 |
 | <strong>収録内容</strong> | カラーイラスト、未収録イラスト、企画イラスト | 過去の連載を懐かしむだけでなく、<strong>新たな発見</strong>がある。 |
 | <strong>コレクション価値</strong> | 連載10周年記念の<strong>初の公式イラスト集</strong>。 | 記念碑的価値が高く、ファンなら<strong>手元に置いておきたい</strong>逸品。 |
