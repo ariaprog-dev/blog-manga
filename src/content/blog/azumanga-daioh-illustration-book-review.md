@@ -2,6 +2,7 @@
 title: あずまんが大王イラスト集 10周年記念版の色彩が語る日常の輝き
 description: 『あずまんが大王』10周年記念イラスト集は、単なる画集ではない。あずまきよひこ氏の色彩感覚と懐かしいキャラクターたちの魅力を深掘りし、ファン必携の理由を解説する。
 pubDate: '2026-10-24'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/mangazenkan/cabinet/syncip_0057/shogaku00260_01.jpg?_ex=600x600
 genre: manga
 mediaType: comic

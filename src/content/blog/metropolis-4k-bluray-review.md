@@ -2,6 +2,7 @@
 title: 『メトロポリス』Blu-ray（BCXA-0093）：手塚×りんたろう×大友SFアニメの金字塔を再体験する価値
 description: 手塚治虫原作、りんたろう監督、大友克洋脚本による2001年公開のSFアニメ映画『メトロポリス』のバンダイビジュアル製Blu-ray版（BCXA-0093）を徹底解説。HD映像で味わうレトロフューチャーの映像美と普遍的テーマを深掘りする。
 pubDate: '2026-09-19'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0930/4934569350930.jpg?_ex=600x600
 genre: manga
 mediaType: anime

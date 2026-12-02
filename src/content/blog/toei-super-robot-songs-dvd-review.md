@@ -2,6 +2,7 @@
 title: 魂揺さぶる名曲の軌跡！東映スーパーロボット主題歌大全集の深掘り
 description: 東映スーパーロボット主題歌大全集DVDの真価を徹底解説。半世紀にわたるロボットアニメ史を彩る名曲たちの音源・映像クオリティ、選曲意図、そして時代が凝縮された楽曲の設計思想を深掘りする。
 pubDate: '2026-09-26'
+updatedDate: '2026-12-01'
 heroImage: 'https://pics.dmm.com/mono/movie/animation/n_659cobc6517/n_659cobc6517pl.jpg'
 genre: manga
 mediaType: anime

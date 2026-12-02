@@ -2,6 +2,7 @@
 title: '大友克洋「AKIRA」4Kリマスター版の真価を探る！通常BDとの違い・圧倒的音響と映像体験を徹底検証'
 description: 'アニメ史の金字塔『AKIRA』4K ULTRA HD Blu-rayを徹底レビュー。35mmマスターからの4Kスキャン、ハイパーソニック・サウンド192kHz、HDRによるネオ東京の夜景、再生環境の注意点まで詳しく解説します。'
 pubDate: '2026-09-04'
+updatedDate: '2026-12-01'
 heroImage: 'https://pics.dmm.com/mono/movie/animation/n_609bcqa9/n_609bcqa9pl.jpg'
 genre: 'manga'
 featured: true

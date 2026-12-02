@@ -2,6 +2,7 @@
 title: '横山光輝『伊達政宗』全4巻レビュー！独眼竜の人間ドラマと横山劇画の読みどころ'
 description: '横山光輝版『伊達政宗』全4巻の魅力を徹底レビュー。山岡荘八原作による戦国ロマンの真髄、人間味あふれる独眼竜の成長と苦悩、全巻揃えて通読すべき理由を解説。'
 pubDate: '2026-10-17'
+updatedDate: '2026-12-01'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/renet3/cabinet/scan280/0000078394.jpg?_ex=600x600'
 genre: 'manga'
 mediaType: 'comic'

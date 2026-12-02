@@ -2,6 +2,7 @@
 title: 学習まんが 日本の歴史で、過ぎ去りし熱狂を夜更けに再読するロマン！
 description: 集英社 コンパクト版 学習まんが 日本の歴史 全22巻セットは、年表暗記の苦痛を解消し「生きた歴史」を体感できる傑作。大人も子供も夢中になれる、ストーリー重視の学習まんがの魅力を徹底解説します。
 pubDate: '2026-07-09'
+updatedDate: '2026-12-01'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9351/9784082399351_1_8.jpg?_ex=600x600'
 genre: 不朽の名作・ヒューマン
 sidebarProducts:

@@ -2,6 +2,7 @@
 title: 'モブサイコ100 コミック全巻セット選び方ガイド｜ONE原作全16巻の構成と購入形態比較'
 description: 'ONE『モブサイコ100』全16巻の物語構造と、紙の全巻セット・中古まとめ買い・電子書籍版それぞれのコストと保管面の選び方を整理します。'
 pubDate: '2026-09-18'
+updatedDate: '2026-12-01'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b600usgk00886/b600usgk00886pl.jpg'
 genre: manga
 mediaType: comic

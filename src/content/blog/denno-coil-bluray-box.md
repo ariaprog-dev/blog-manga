@@ -2,6 +2,7 @@
 title: 電脳コイル Blu-ray BOXは買い？音響と映像美のクオリティを本音レビュー
 description: 「電脳コイル Blu-ray BOX」で磯光雄監督の傑作SFアニメを堪能。AR技術が日常に溶け込む近未来世界を、最高峰の映像・音響で体験！緻密な物語と現代に通じる倫理の問いかけが魅力。
 pubDate: '2026-08-29'
+updatedDate: '2026-12-01'
 heroImage: https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8393/4934569368393.jpg?_ex=600x600
 genre: manga
 mediaType: anime

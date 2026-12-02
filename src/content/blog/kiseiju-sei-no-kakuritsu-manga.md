@@ -2,6 +2,7 @@
 title: '『寄生獣』原作漫画＆アニメ『セイの格率』徹底考察：ミギーが問いかける命の境界線'
 description: '岩明均の名作SF漫画『寄生獣』とアニメ『寄生獣 セイの格率』の魅力を深掘り。泉新一とミギーの共生、生命倫理のテーマ、原作コミックと配信視聴の選び方まで解説します。'
 pubDate: '2026-08-03'
+updatedDate: '2026-12-01'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b900dkds01941/b900dkds01941pl.jpg'
 genre: サスペンス・ミステリー
 sidebarProducts:

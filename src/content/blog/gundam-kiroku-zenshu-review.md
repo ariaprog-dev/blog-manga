@@ -2,6 +2,7 @@
 title: '初代ガンダム創造の原点！日本サンライズ版『機動戦士ガンダム 記録全集』と関連設定資料の現在'
 description: '初代『機動戦士ガンダム』の制作記録として日本サンライズから刊行された伝説の『記録全集』全5巻の資料的価値と、現行で入手しやすい公式設定資料集・研究書籍の選び方を徹底解説します。'
 pubDate: '2026-09-11'
+updatedDate: '2026-12-01'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6730/9784815626730_1_9.jpg?_ex=600x600'
 genre: 'manga'
 mediaType: 'comic'

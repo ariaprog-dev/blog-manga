@@ -2,6 +2,7 @@
 title: '『Monster』浦沢直樹が描く人間の深淵と善悪の境界線：漫画好きが本音で語る傑作サスペンス'
 description: '浦沢直樹の傑作サスペンス『MONSTER』全18巻（完全版全9巻）の真髄を徹底深掘りレビュー。冷戦崩壊期のドイツ・チェコを舞台に天才外科医テンマが追う「絶対悪ヨハン」の正体。完全版 vs 通常版 vs 電子書籍の比較表、読書ロードマップと伏線構造をネタバレなしで完全解説。'
 pubDate: '2026-09-02'
+updatedDate: '2026-12-01'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b600bsgk02714/b600bsgk02714pl.jpg'
 genre: 'manga'
 mediaType: 'comic'

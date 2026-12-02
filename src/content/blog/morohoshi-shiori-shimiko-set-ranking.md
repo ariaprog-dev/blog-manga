@@ -2,6 +2,7 @@
 title: '【2026年最新】諸星大二郎 栞と紙魚子 完全版 全巻おすすめ人気ランキング2選を徹底比較！'
 description: '諸星大二郎 栞と紙魚子 完全版 全巻の選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-01'
+updatedDate: '2026-12-01'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b478amosn00691/b478amosn00691pl.jpg'
 genre: 'manga'
 mediaType: 'comic'

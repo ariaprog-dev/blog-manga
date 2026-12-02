@@ -2,6 +2,7 @@
 title: '大ベルセルク展 公式図録（THE ARTWORK OF BERSERK）は買いか？値段以上の価値と心を抉る生原画の真髄'
 description: '三浦建太郎先生の魂の筆致をA4大判400P超で凝縮した『大ベルセルク展 公式図録』を徹底レビュー。通常単行本との圧倒的な違い、単行本未収録カット、サイズ・保管の注意点までファン目線で本音解説します。'
 pubDate: '2026-08-30'
+updatedDate: '2026-12-01'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b371khkss06951/b371khkss06951pl.jpg'
 genre: 'manga'
 featured: true

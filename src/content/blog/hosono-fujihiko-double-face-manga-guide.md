@@ -2,6 +2,7 @@
 title: '細野不二彦『ダブル・フェイス』全巻ガイド｜ストーリー構造と作品版の選び方'
 description: '『キャット・ウォーカー』との違いを含め、細野不二彦『ダブル・フェイス』全巻の人間ドラマの深みと配信形式・関連単行本の選び方を整理して解説します。'
 pubDate: '2026-09-30'
+updatedDate: '2026-12-01'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b600osgk01337/b600osgk01337pl.jpg'
 genre: manga
 mediaType: comic

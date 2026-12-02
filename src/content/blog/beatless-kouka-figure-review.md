@@ -2,6 +2,7 @@
 title: 'BEATLESS 紅霞 1/8スケールフィギュアの造形美を徹底解説！redjuice氏完全監修の仕様と展示注意点'
 description: 'グッドスマイルカンパニー製『BEATLESS 紅霞』1/8フィギュアの公式仕様・造形ポイントを徹底解説。巨大デバイス「Bloodprayers（ブラッドプレイヤーズ）」の緻密なメカ造形、真紅の髪のグラデーション、展示スペースと台座の注意点まで詳しく紹介します。'
 pubDate: '2026-07-29'
+updatedDate: '2026-12-01'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/cross-one/cabinet/onesell045/cs131b8e888d.jpg?_ex=600x600'
 genre: 'ホビー・フィギュア'
 featured: true

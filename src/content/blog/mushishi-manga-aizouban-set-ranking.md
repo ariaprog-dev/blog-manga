@@ -2,6 +2,7 @@
 title: 【2026年最新】漆原友紀 蟲師 愛蔵版 全巻セットおすすめ人気ランキング3選を徹底比較！
 description: 漆原友紀 蟲師 愛蔵版 全巻セットの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。
 pubDate: '2026-09-25'
+updatedDate: '2026-12-01'
 heroImage: https://ebook-assets.dmm.com/digital/e-book/b900alds20444/b900alds20444pl.jpg
 genre: manga
 mediaType: comic

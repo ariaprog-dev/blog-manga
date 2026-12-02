@@ -2,6 +2,7 @@
 title: OVA版 ロードス島戦記 デジタルリマスター：蘇る剣と魔法の原点
 description: 日本ファンタジーの金字塔「ロードス島戦記」OVA版デジタルリマスターを深掘り。色褪せない名作が最新技術でどう蘇ったか、その映像美と作品の持つ普遍的な魅力を解説。
 pubDate: '2026-09-16'
+updatedDate: '2026-12-01'
 heroImage: 'https://pics.dmm.com/mono/movie/animation/n_747kaxa9829/n_747kaxa9829pl.jpg'
 genre: manga
 mediaType: anime

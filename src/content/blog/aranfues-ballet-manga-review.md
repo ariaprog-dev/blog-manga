@@ -2,6 +2,7 @@
 title: 『愛のアランフェス 5』バレエ漫画の金字塔が描く魂の舞踏と人間ドラマの深層
 description: 槙村さとるの名作バレエ漫画『愛のアランフェス 5』を徹底レビュー。主人公の葛藤と成長、そして卓越した舞踊描写に隠された作者の意図を深掘りし、その普遍的な魅力を語る。
 pubDate: '2026-10-03'
+updatedDate: '2026-12-01'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/4441/2000002144441.jpg?_ex=600x600'
 genre: manga
 mediaType: comic

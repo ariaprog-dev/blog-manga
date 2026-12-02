@@ -2,6 +2,7 @@
 title: オノ・ナツメ『つらつらわらじ 特別編』：静かな時代劇の魅力とコスパを深掘り
 description: オノ・ナツメ『つらつらわらじ 特別編』の魅力を深掘り。静謐な時代劇のストーリーと、単話から味わえる深い人間ドラマ、手軽に作品世界へ触れられる読書体験を解説する。
 pubDate: '2026-09-15'
+updatedDate: '2026-12-01'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b900ukds03376/b900ukds03376pl.jpg'
 genre: manga
 mediaType: comic

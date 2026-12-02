@@ -2,6 +2,7 @@
 title: 手塚治虫『ひょうたん駒子』奇妙な魅力とギャグの原点を探る
 description: 手塚治虫『ひょうたん駒子』の魅力を深掘り。奇妙なヒロインが巻き起こす騒動と、手塚流ギャグの真髄を解説。漫画初心者も楽しめる読み方ガイド。
 pubDate: '2026-09-10'
+updatedDate: '2026-12-01'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b900okds04330/b900okds04330pl.jpg'
 genre: manga
 mediaType: comic

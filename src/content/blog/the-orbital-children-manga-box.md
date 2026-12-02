@@ -2,6 +2,7 @@
 title: 地球外少年少女 Collectors BOX：全特典を徹底解析！この決定版は誰向き？
 description: 「地球外少年少女 Collectors BOX」は、磯光雄監督SFアニメの真髄を最高の映像・音響で体験。作品世界への深い没入と再考察を可能にするファン向けのコレクターズアイテムの特徴と選び方を解説します。
 pubDate: '2026-08-22'
+updatedDate: '2026-12-01'
 heroImage: 'https://pics.dmm.com/mono/movie/animation/n_645eyxa14027/n_645eyxa14027pl.jpg'
 genre: SF・ファンタジー
 mediaType: anime
