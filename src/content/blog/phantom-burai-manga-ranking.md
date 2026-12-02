@@ -1,8 +1,8 @@
 ---
-title: 【2026年最新】新谷かおる ファントム無頼 文庫版 全巻おすすめ人気ランキング4選を徹底比較！
+title: '新谷かおる『ファントム無頼』文庫版・全巻セットの比較ガイド｜関連資料と選び方'
 description: 新谷かおる ファントム無頼 文庫版 全巻の選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。
 pubDate: '2026-10-12'
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-02'
 heroImage: https://ebook-assets.dmm.com/digital/e-book/b750egrzr06158/b750egrzr06158pl.jpg
 genre: manga
 mediaType: comic

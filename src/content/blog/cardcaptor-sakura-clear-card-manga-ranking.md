@@ -1,7 +1,8 @@
 ---
-title: '【2026年最新】CLAMP カードキャプターさくら クリアカード編 全巻おすすめ人気ランキング4選を徹底比較！'
+title: 'CLAMP『カードキャプターさくら クリアカード編』全巻・特装版の比較と選び方'
 description: 'CLAMP『カードキャプターさくら クリアカード編』全16巻完結！電子書籍 vs 紙単行本 vs 特装版 vs 小説版の徹底比較ランキング。全巻総額相場、旧作クロウカード編からの繋がり早見表、限定版グッズの価値まで完全網羅。'
 pubDate: '2026-10-08'
+updatedDate: '2026-12-02'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b900skds02906/b900skds02906pl.jpg'
 genre: 'manga'
 mediaType: 'comic'

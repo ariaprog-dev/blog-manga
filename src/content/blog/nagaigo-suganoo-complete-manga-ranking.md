@@ -1,7 +1,8 @@
 ---
-title: '【2026年最新】永井豪 凄ノ王 完全版 全巻おすすめ人気ランキング4選を徹底比較！'
+title: '永井豪『凄ノ王』完全版・文庫版・電子版の比較ガイド｜収録範囲と選び方'
 description: '永井豪 凄ノ王 完全版 全巻の選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-07'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8496/9784835458496_1_5.jpg?_ex=600x600'
 genre: 'manga'
 mediaType: 'comic'

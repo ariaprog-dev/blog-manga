@@ -1,8 +1,8 @@
 ---
-title: 【2026年最新】五十嵐大介 魔女 完全版 全巻おすすめ人気ランキング3選を徹底比較！
+title: '五十嵐大介『魔女』完全版・電子版の比較ガイド｜装丁・収録作の違いと選び方'
 description: 五十嵐大介 魔女 完全版 全巻の選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。
 pubDate: '2026-09-06'
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-02'
 heroImage: 'https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5648/2000000125648.jpg?_ex=600x600'
 genre: manga
 mediaType: comic

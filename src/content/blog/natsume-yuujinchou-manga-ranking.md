@@ -1,8 +1,8 @@
 ---
-title: '【2026年最新】緑川ゆき 夏目友人帳 コミック 全巻おすすめ人気ランキング4選を徹底比較！'
+title: '緑川ゆき『夏目友人帳』コミック全巻・電子版・アニメ版の比較ガイド｜選び方まとめ'
 description: '緑川ゆき 夏目友人帳 コミック 全巻の選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。'
 pubDate: '2026-10-15'
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-02'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b371khkss08364/b371khkss08364pl.jpg'
 genre: 'manga'
 mediaType: 'comic'

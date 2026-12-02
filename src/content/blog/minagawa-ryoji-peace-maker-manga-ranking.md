@@ -1,7 +1,8 @@
 ---
-title: 【2026年最新】皆川亮二 PEACE MAKER 全巻セットおすすめ人気ランキング4選を徹底比較！
+title: '皆川亮二『PEACE MAKER』全巻セット・電子版の比較ガイド｜紙と電子の選び方'
 description: 皆川亮二 PEACE MAKER 全巻セットの選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。
 pubDate: '2026-10-06'
+updatedDate: '2026-12-02'
 heroImage: https://ebook-assets.dmm.com/digital/e-book/b950nshes02447/b950nshes02447pl.jpg
 genre: manga
 mediaType: comic

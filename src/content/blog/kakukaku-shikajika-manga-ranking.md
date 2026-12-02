@@ -1,8 +1,8 @@
 ---
-title: 【2026年最新】東村アキコ かくかくしかじか 全巻おすすめ人気ランキング3選を徹底比較！
+title: '東村アキコ『かくかくしかじか』全巻セット・電子版の選び方比較ガイド'
 description: 東村アキコ かくかくしかじか 全巻の選び方・おすすめ比較まとめ。違いやメリット・デメリットを徹底解説。
 pubDate: '2026-09-21'
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-02'
 heroImage: https://ebook-assets.dmm.com/digital/e-book/b950xshes83088/b950xshes83088pl.jpg
 genre: manga
 mediaType: comic
