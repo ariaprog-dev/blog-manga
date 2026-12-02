@@ -2,7 +2,7 @@
 title: 'モブサイコ100 コミック全巻セット選び方ガイド｜ONE原作全16巻の構成と購入形態比較'
 description: 'ONE『モブサイコ100』全16巻の物語構造と、紙の全巻セット・中古まとめ買い・電子書籍版それぞれのコストと保管面の選び方を整理します。'
 pubDate: '2026-09-18'
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-02'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b600usgk00886/b600usgk00886pl.jpg'
 genre: manga
 mediaType: comic
@@ -20,17 +20,7 @@ sidebarProducts:
   url: https://al.dmm.com/?lurl=https%3A%2F%2Ftv.dmm.com%2Fvod%2Fdetail%2F%3Ftitle%3Dsfnajnwzqsptdgtgohmjdq3w6%26season%3Dtkkvz49dohahzqij1s8560osf&af_id=DMMaria-999&ch=api
   imageUrl: https://ebook-assets.dmm.com/digital/e-book/b600usgk00886/b600usgk00886pl.jpg
   microCopy: 詳細を見る
-- title: モブサイコ100
-  url: https://al.dmm.com/?lurl=https%3A%2F%2Ftv.dmm.com%2Fvod%2Fdetail%2F%3Ftitle%3Dsfnajnwzqsptdgtgohmjdq3w6%26season%3D4dwoqzzrc56p9zzahxz26xsnc&af_id=DMMaria-999&ch=api
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b600usgk00886/b600usgk00886pl.jpg
-  microCopy: 詳細を見る
-- title: 舞台『モブサイコ100』
-  url: https://al.dmm.com/?lurl=https%3A%2F%2Ftv.dmm.com%2Fvod%2Fdetail%2F%3Ftitle%3D9mdo9jysvjgk13qh8340jtsn0%26season%3Diu114uso99t5b1mco7r44spw4&af_id=DMMaria-999&ch=api
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b600usgk00886/b600usgk00886pl.jpg
-  microCopy: 詳細を見る
 heroImages:
-- https://ebook-assets.dmm.com/digital/e-book/b600usgk00886/b600usgk00886pl.jpg
-- https://ebook-assets.dmm.com/digital/e-book/b600usgk00886/b600usgk00886pl.jpg
 - https://ebook-assets.dmm.com/digital/e-book/b600usgk00886/b600usgk00886pl.jpg
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。

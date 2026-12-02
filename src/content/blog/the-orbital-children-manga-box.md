@@ -2,7 +2,7 @@
 title: 地球外少年少女 Collectors BOX：全特典を徹底解析！この決定版は誰向き？
 description: 「地球外少年少女 Collectors BOX」は、磯光雄監督SFアニメの真髄を最高の映像・音響で体験。作品世界への深い没入と再考察を可能にするファン向けのコレクターズアイテムの特徴と選び方を解説します。
 pubDate: '2026-08-22'
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-02'
 heroImage: 'https://pics.dmm.com/mono/movie/animation/n_645eyxa14027/n_645eyxa14027pl.jpg'
 genre: SF・ファンタジー
 mediaType: anime
@@ -18,13 +18,8 @@ sidebarProducts:
   url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fdvd%2F-%2Fdetail%2F%3D%2Fcid%3Dn_645eyxa14027%2F&af_id=DMMaria-999&ch=api
   imageUrl: https://pics.dmm.com/mono/movie/animation/n_645eyxa14027/n_645eyxa14027pl.jpg
   microCopy: 詳細を見る
-- title: 地球外少年少女 公式設定資料集 磯光雄の世界
-  url: https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9C%B0%E7%90%83%E5%A4%96%E5%B0%91%E5%B9%B4%E5%B0%91%E5%A5%B3%20%E8%A8%AD%E5%AE%9A%E8%B3%87%E6%96%99%E9%9B%86%2F
-  imageUrl: 'https://pics.dmm.com/mono/movie/animation/n_645eyxa14027/n_645eyxa14027pl.jpg'
-  microCopy: 詳細を見る
 heroImages:
 - https://pics.dmm.com/mono/movie/animation/n_645eyxa14027/n_645eyxa14027pl.jpg
-- 'https://pics.dmm.com/mono/movie/animation/n_645eyxa14027/n_645eyxa14027pl.jpg'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
 

@@ -2,7 +2,7 @@
 title: '細野不二彦『ダブル・フェイス』全巻ガイド｜ストーリー構造と作品版の選び方'
 description: '『キャット・ウォーカー』との違いを含め、細野不二彦『ダブル・フェイス』全巻の人間ドラマの深みと配信形式・関連単行本の選び方を整理して解説します。'
 pubDate: '2026-09-30'
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-02'
 heroImage: 'https://ebook-assets.dmm.com/digital/e-book/b600osgk01337/b600osgk01337pl.jpg'
 genre: manga
 mediaType: comic
@@ -20,17 +20,8 @@ sidebarProducts:
   url: https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F101527%2Fb600osgk01337%2F&af_id=DMMaria-999&ch=api
   imageUrl: https://ebook-assets.dmm.com/digital/e-book/b600osgk01337/b600osgk01337pl.jpg
   microCopy: 詳細を見る
-- title: ダブル・フェイス
-  url: https://al.dmm.com/?lurl=https%3A%2F%2Fbook.dmm.com%2Fproduct%2F101527%2Fb600osgk01337%2F&af_id=DMMaria-999&ch=api
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b600osgk01337/b600osgk01337pl.jpg
-  microCopy: 詳細を見る
-- title: ダブル・フェイス 24
-  url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt07259514%2F&af_id=DMMaria-999&ch=api
-  imageUrl: https://ebook-assets.dmm.com/digital/e-book/b600osgk01337/b600osgk01337pl.jpg
-  microCopy: 詳細を見る
 heroImages:
 - https://ebook-assets.dmm.com/digital/e-book/b213cnhbg04580/b213cnhbg04580pl.jpg
-- https://ebook-assets.dmm.com/digital/e-book/b600osgk01337/b600osgk01337pl.jpg
 - https://ebook-assets.dmm.com/digital/e-book/b600osgk01337/b600osgk01337pl.jpg
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。

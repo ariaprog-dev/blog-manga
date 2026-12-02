@@ -20,7 +20,7 @@ sidebarProducts:
   microCopy: 詳細を見る
 - title: 魔女 第2集
   url: https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbk251_2508796%2F&af_id=DMMaria-999&ch=api
-  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/5648/2000000125648.jpg?_ex=600x600
+  imageUrl: https://thumbnail.image.rakuten.co.jp/@0_mall/rakutenkobo-ebooks/cabinet/9145/2000002809145.jpg?_ex=600x600
   microCopy: 詳細を見る
 - title: 魔女 【電子書籍 第1集】
   url: https://hb.afl.rakuten.co.jp/hgc/g00reb41.ve2q58c2.g00reb41.ve2q61ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenkobo-ebooks%2F5b965f0a5942417e933a9d4bdcceb35c%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutenkobo-ebooks%2Fi%2F17819358%2F&rafcid=wsc_i_is_732732a1-5b08-44e2-a7a6-bdd68daad98b

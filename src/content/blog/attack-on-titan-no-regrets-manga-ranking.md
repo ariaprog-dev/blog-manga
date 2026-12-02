@@ -22,11 +22,11 @@ sidebarProducts:
     microCopy: '詳細を見る'
   - title: '特装版 進撃の巨人 悔いなき選択 1'
     url: 'https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt07321424%2F&af_id=DMMaria-999&ch=api'
-    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0469/9784063770469.jpg?_ex=600x600'
+    imageUrl: 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9616/9784063769616_1_19.jpg?_ex=600x600'
     microCopy: '詳細を見る'
 heroImages:
   - 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0469/9784063770469.jpg?_ex=600x600'
-  - 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0469/9784063770469.jpg?_ex=600x600'
+  - 'https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9616/9784063769616_1_19.jpg?_ex=600x600'
 ---
 > 💡 <strong>PR/Notice</strong>: 本ページはアフィリエイトプログラムによる収益を得ています。
 
