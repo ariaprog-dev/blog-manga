@@ -32,7 +32,7 @@ heroImages:
 
 「進撃の巨人」屈指の人気キャラクター、リヴァイ兵長の知られざる過去を描いた公式スピンオフ『悔いなき選択』。地下街のゴロツキだった彼がいかにして調査兵団に入隊し、「人類最強の兵士」と呼ばれるに至ったのか――その壮絶な軌跡が描かれます。
 
-今回はファン必携の特装版コミックスや関連作品を徹底比較し、おすすめランキング形式で紹介します。
+今回はファン必携の特装版コミックス全2巻の違いと選び方を比較ガイドとして整理しました。
 
 <div class="affiliate-product-card" style="margin: 28px 0; padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.04); font-family: sans-serif;">
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center;">
@@ -64,7 +64,7 @@ heroImages:
 <div style="margin-top: 12px; text-align: right; font-size: 0.75rem; color: #a0aec0;">※各ECサイトの最新価格や在庫状況は各リンク先でご確認ください。</div>
 </div>
 
-## 第1位：特装版 進撃の巨人 悔いなき選択 2（完結巻・小冊子付き）
+## 特装版 進撃の巨人 悔いなき選択 2（完結巻・小冊子付き）
 
 リヴァイとエルヴィン団長の運命的な出会いと、調査兵団としての初陣、そして哀しくも胸を打つ決断を描いた感動のクライマックス巻です。特装版には、連載当時の貴重なカラーイラストやキャラクターラフスケッチを収録した豪華小冊子が付属。作品の深層に触れる決定版となっています。
 
@@ -73,11 +73,11 @@ heroImages:
 <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.84rem; font-weight: 700;"><a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=170&pc_id=185&pl_id=27060&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fwww.amazon.co.jp%2Fs%3Fk%3D%25E7%2589%25B9%25E8%25A3%2585%25E7%2589%2588%2520%25E9%2580%25B2%25E6%2592%2583%25E3%2581%25AE%25E5%25B7%25A8%25E4%25BA%25BA%2520%25E6%2582%2594%25E3%2581%2584%25E3%2581%25AA%25E3%2581%258D%25E9%2581%25B8%25E6%258A%259E%25202" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #b45309; border: 1px solid #f59e0b;">Amazonで価格を見る</a><a href="https://hb.afl.rakuten.co.jp/hgc/06bf284d.0ec76ac0.06bf284e.9bf246b7/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E7%89%B9%E8%A3%85%E7%89%88%20%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA%20%E6%82%94%E3%81%84%E3%81%AA%E3%81%8D%E9%81%B8%E6%8A%9E%202%2F" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #bf0000; border: 1px solid #fca5a5;">楽天市場で見る</a><a href="https://af.moshimo.com/af/c/click?a_id=5787716&p_id=1225&pc_id=1925&pl_id=27061&s_v=b5Rz2dtPAnup&url=https%3A%2F%2Fshopping.yahoo.co.jp%2Fsearch%3Fp%3D%25E7%2589%25B9%25E8%25A3%2585%25E7%2589%2588%2520%25E9%2580%25B2%25E6%2592%2583%25E3%2581%25AE%25E5%25B7%25A8%25E4%25BA%25BA%2520%25E6%2582%2594%25E3%2581%2584%25E3%2581%25AA%25E3%2581%258D%25E9%2581%25B8%25E6%258A%259E%25202" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #cc0029; border: 1px solid #fda4af;">Yahoo!ショッピングで見る</a><a href="https://al.dmm.com/?lurl=https%3A%2F%2Fwww.dmm.com%2Fmono%2Fbook%2F-%2Fdetail%2F%3D%2Fcid%3Dbkt07329912%2F&af_id=DMMaria-999&ch=api" target="_blank" rel="sponsored noopener noreferrer" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border-radius: 6px; background: #ffffff; text-decoration: none; line-height: 1.25; color: #1d4ed8; border: 1px solid #93c5fd;">DMMで見る</a></div>
 </div>
 
-## 第2位：特装版 進撃の巨人 悔いなき選択 1（地下街編・美麗特装仕様）
+## 特装版 進撃の巨人 悔いなき選択 1（地下街編・美麗特装仕様）
 
 王都の地下街で立体機動装置を自在に操り、仲間たちとともに生きていたリヴァイの原点を鮮烈に描く第1巻。圧倒的な画力と躍動感あるアクションシーンは本編ファンも息を呑む完成度です。特装版仕様ならではの装丁の美しさは本棚に並べた際の満足度を高めてくれます。
 
-<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/umwelt-igarashi-daisuke-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">五十嵐大介作品集「ウムヴェルト」異形の世界に潜む思考の深淵</a> ／ <a href="/blog/kakukaku-shikajika-manga-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">東村アキコ かくかくしかじか 全巻おすすめ人気ランキング3選を徹底比較！</a></p>
+<p class="internal-related-note" style="margin: 16px 0; padding: 10px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 0.88rem; line-height: 1.6; color: #334155;">🔗 <strong>あわせて読みたい関連解説</strong>：<a href="/blog/umwelt-igarashi-daisuke-review/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">五十嵐大介作品集「ウムヴェルト」異形の世界に潜む思考の深淵</a> ／ <a href="/blog/kakukaku-shikajika-manga-ranking/" style="color: #0369a1; font-weight: 600; text-decoration: underline;">東村アキコ『かくかくしかじか』全巻セット・電子版の選び方比較ガイド</a></p>
 
 <div class="affiliate-slim-links" style="margin: 18px 0 24px 0; padding: 12px 16px; border: 1px solid #e2e8f0; border-left: 4px solid #2563eb; border-radius: 8px; background: #eff6ff; font-family: sans-serif;">
 <div style="font-size: 0.9rem; color: #1e293b; margin-bottom: 8px; line-height: 1.4;">🛒 <strong>特装版 進撃の巨人 悔いなき選択 1（地下街編・美麗特装仕様）</strong></div>
@@ -94,8 +94,8 @@ heroImages:
 
 | ラインナップ | 参考価格目安 | 主な仕様・注目ポイント |
 | :--- | :--- | :--- |
-| 第1位：特装版 進撃の巨人 悔いなき選択 2（完結巻） | 最新価格は各ショップで確認 | クライマックス収録に加え、連載時カラーイラスト・ラフスケッチ小冊子付きの完結編 |
-| 第2位：特装版 進撃の巨人 悔いなき選択 1 | 最新価格は各ショップで確認 | 王都地下街から調査兵団との邂逅までを描く第1巻の特装装丁版 |
+| 特装版 進撃の巨人 悔いなき選択 2（完結巻） | 最新価格は各ショップで確認 | クライマックス収録に加え、連載時カラーイラスト・ラフスケッチ小冊子付きの完結編 |
+| 特装版 進撃の巨人 悔いなき選択 1 | 最新価格は各ショップで確認 | 王都地下街から調査兵団との邂逅までを描く第1巻の特装装丁版 |
 | 電子書籍版・中古紙版との比較視点 | 各ストア・流通在庫による | 特典小冊子の有無・状態や配送条件を確認のうえ、電子版と紙版を比較して選択可能 |
 
 ## 紙書籍（特装版）と電子書籍・関連メディアの選び方
